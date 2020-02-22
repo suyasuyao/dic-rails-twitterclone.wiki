@@ -71,3 +71,8 @@ dicのRuby on Rails入門シリーズ課題【TwitterClone】課題を行う
 - timestamp ※自動で作成
 - content 文字以上140文字以下
 
+## 画面設計
+
+bootstrapを使う
+ヘッダーとフッターにわける
+
