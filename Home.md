@@ -52,7 +52,22 @@ dicのRuby on Rails入門シリーズ課題【TwitterClone】課題を行う
 
 
 
-# 必要機能
-## tweet
+# 設計
+## 発言機能(mention)
 
-tweetの
+発言を記録する機能
+ツイッターのツイートにあたる
+機能名はmentionとする
+
+### 必要画面
+- 作成
+- 作成確認
+- 一覧
+- 編集
+- 削除
+
+### モデル
+- id ※自動で作成
+- timestamp ※自動で作成
+- content 文字以上140文字以下
+
