@@ -53,6 +53,9 @@ dicのRuby on Rails入門シリーズ課題【TwitterClone】課題を行う
 
 
 # 設計
+# アプリの名前
+HelloChat　（仮）
+
 ## 発言機能(mention)
 
 発言を記録する機能
